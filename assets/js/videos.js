@@ -25,6 +25,7 @@ const VIDEOS = [
   vid("talking-head-reel-2", "Podcast-style talking-head reel", "reels"),
   vid("lake-tahoe-geography", "Lake Tahoe: geography YouTube video with 3D maps and motion graphics", "youtube", false),
   vid("animated-psychology-explainer", "Hand-drawn animated psychology explainer for YouTube", "youtube", false),
+  vid("cold-war-documentary-trailer", "The Cold War, 1947–1991: documentary trailer with real archive footage, EN/PT subtitles and trailer sound design", "documentary", false),
   vid("true-crime-documentary-trailer", "Three Faces of a Killer: true crime documentary trailer (narration, sound design, motion graphics)", "documentary", false),
   vid("megalodon-documentary", "Megalodon: documentary edit with narration and sound design", "documentary", false),
   vid("reformation-documentary", "The Protestant Reformation: historical documentary with archive motion", "documentary", false),
